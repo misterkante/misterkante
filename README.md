@@ -20,8 +20,8 @@ Most of this code lives in private client repositories, which is why the links b
 |---|---|---|---|
 | [MAO Codes](https://mao.codes) | Artworks you talk to, by text and voice | Mobile app, web and API. Junior tech lead from January to August 2026 | React Native, Expo, React, NestJS, PostgreSQL |
 | [Time Builders](https://time-builders-webpage.vercel.app) | Website of a creative development studio, with case studies | Website development, to the studio's spec | Next.js, TypeScript, Tailwind CSS, GSAP |
-| [Hope With Bitcoin](https://hopewithbitcoin.org) | Bitcoin books for children, in four languages, paid with Lightning | Front-end, in a team | Next.js, TypeScript |
-| [Miyaprint](https://miyaprint.com) | Online print shop: order and send files from your phone | Front-end | Next.js, TypeScript |
+| [Hope With Bitcoin](https://hopewithbitcoin.org) | Bitcoin books for children, in four languages, paid with Lightning | First version of the sales funnel: brand, 3D scene, short checkout, BTCPay Lightning payment, secure download delivery; then the Christmas campaign page. In a team | Next.js, TypeScript, BTCPay |
+| [Miyaprint](https://miyaprint.com) | Online print shop: order and send files from your phone | Built it end to end: order flow, shop back office, file storage with checks on uploaded files, e-mail alerts, fixes from two pentests, automated deployment | Next.js, TypeScript, PostgreSQL, Drizzle, Cloudflare R2, Vercel |
 | [Miyabi](https://www.miyabi-shops.com) | Custom jewellery store with affiliation | Front-end lead | - |
 | [Minds3 Academy](https://academy.minds3o.com) | Web3 learning platform | Front-end and back-end, server-side video encoding, VPS deployment | Next.js, NestJS, Prisma, PostgreSQL |
 | [Minds Charity](https://charity.minds3o.com) | Crypto donations with a public ledger | Production deployment | Docker, Nginx, Dokku |
