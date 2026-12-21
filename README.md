@@ -19,14 +19,18 @@ Most of this code lives in private client repositories, which is why the links b
 | Product | What it is | My part | Stack |
 |---|---|---|---|
 | [MAO Codes](https://mao.codes) | Artworks you talk to, by text and voice | Mobile app, web and API. Junior tech lead from January to August 2026 | React Native, Expo, React, NestJS, PostgreSQL |
+| [Time Builders](https://time-builders-webpage.vercel.app) | Website of a creative development studio, with case studies | Website development, to the studio's spec | Next.js, TypeScript, Tailwind CSS, GSAP |
+| [Hope With Bitcoin](https://hopewithbitcoin.org) | Bitcoin books for children, in four languages, paid with Lightning | Front-end, in a team | Next.js, TypeScript |
+| [Miyaprint](https://miyaprint.com) | Online print shop: order and send files from your phone | Front-end | Next.js, TypeScript |
+| [Miyabi](https://www.miyabi-shops.com) | Custom jewellery store with affiliation | Front-end lead | - |
 | [Minds3 Academy](https://academy.minds3o.com) | Web3 learning platform | Front-end and back-end, server-side video encoding, VPS deployment | Next.js, NestJS, Prisma, PostgreSQL |
 | [Minds Charity](https://charity.minds3o.com) | Crypto donations with a public ledger | Production deployment | Docker, Nginx, Dokku |
 | [Blue'Ston Connect](https://bluestoneconnect.bj) | NFC business cards | Front-end and back-end, built to the project owner's spec | Next.js, NestJS, Supabase |
-| [Miyabi](https://www.miyabi-shops.com) | Custom jewellery store with affiliation | Front-end lead | — |
-| [Nubi Bar](https://nubibar.com) | Restaurant menu behind a QR code | Design and build | HTML, CSS, JavaScript |
+| [Nubi Bar](https://nubibar.com) | Bar-restaurant and club in Cotonou | QR code menu, then the website front-end and deployment | Next.js, Netlify |
 
 ## Public repositories
 
+- [**FeexPay Docs MCP**](https://github.com/misterkante/feexpay-docs-mcp): unofficial MCP server that gives AI assistants the FeexPay payment API docs (Mobile Money, cards, SDKs, webhooks), synced daily, in English and French. Node.js, GitHub Actions.
 - [**cc-model-router**](https://github.com/misterkante/cc-model-router): routes Claude Code tasks to Haiku, Sonnet or Opus by task type, with a 48-run cost/quality benchmark, verification and escalation. Node.js, MIT.
 - [**AlerteAgri**](https://github.com/misterkante/alerteagri): weather, pest and market alerts for farmers in Benin, over SMS, USSD and an offline PWA. NestJS, React, PostgreSQL.
 - [**WhatsApp Transcriber**](https://github.com/misterkante/whatsapp-transcriber): transcribes WhatsApp voice notes on your own machine, no audio leaves it. Python, faster-whisper.
