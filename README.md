@@ -48,6 +48,6 @@ Most of this code lives in private client repositories, which is why the links b
 - **Made for phones first.** Most customers order from a phone, so that is where the site is designed first.
 - **From the interface to production.** I can build the front-end, the back-end and the deployment, so one person answers for the whole product.
 - **Reliable after launch.** Tested, security-reviewed and monitored once it is live.
-- **Fast with AI, strict with the result.** I use Claude Code every day, and every change is reviewed and tested before it ships.
+- **Fast with AI, strict with the result.** I use Claude Code and Antigravity every day, and every change is reviewed and tested before it ships.
 
 French is my working language and I write English professionally. Based in Cotonou, Benin (GMT+1), the same time as Paris in winter.
