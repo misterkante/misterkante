@@ -43,12 +43,11 @@ Most of this code lives in private client repositories, which is why the links b
 
 ## How I work
 
-- **The identity comes from the brand, not from a template.** I start from what the client already has: the fonts and colours of the logo, real photos, the way their customers order. Then I iterate until every screen holds together. No stock gradients, decorative badges or the look shared by template and AI-generated sites.
-- **Motion that serves the story.** GSAP, WebGL and 3D when they carry the brand, like the CMYK inks on Miyaprint or the 3D scene on Hope With Bitcoin.
-- **Phone first.** Most people I build for order from a phone, so layouts are designed for it first, then for tablet and desktop.
-- **I reproduce before I fix.** A bug is proven by a failing test, then fixed.
-- **I validate at the boundary.** Data is checked where it enters the API, not somewhere inside a service.
-- **I deploy what I build.** VPS, Dokku, Nginx, Vercel, CI and Sentry: I know what runs in production.
-- **AI speeds me up, I stay demanding.** I use Claude Code and Antigravity every day, and every change is still reviewed, tested and checked on a preview before it ships.
+- **Each site has its own identity.** It is built for one brand and looks like that brand, not like a template or a generated site.
+- **Motion with a purpose.** Animation, WebGL and 3D when they help the brand sell, as on Miyaprint and Hope With Bitcoin.
+- **Made for phones first.** Most customers order from a phone, so that is where the site is designed first.
+- **From the interface to production.** I can build the front-end, the back-end and the deployment, so one person answers for the whole product.
+- **Reliable after launch.** Tested, security-reviewed and monitored once it is live.
+- **Fast with AI, strict with the result.** I use Claude Code every day, and every change is reviewed and tested before it ships.
 
 French is my working language and I write English professionally. Based in Cotonou, Benin (GMT+1), the same time as Paris in winter.
